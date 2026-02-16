@@ -105,7 +105,7 @@ void setup() {
 
 // Get Sensor Readings and return JSON object
 String getSensorReadings(){
-  if (SA01.getData() = "OK") {                  // get All data from WindQX device
+  if (SA01.getData() == "OK") {                  // get All data from WindQX device
     // existing readings you already place in JSON:
     float windKmh      = SA01.getWind();          // return wind speed in Km/h
     float temperatureC = SA01.getTemperature();  // return temperature in celsius

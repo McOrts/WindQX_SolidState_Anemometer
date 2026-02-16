@@ -28,7 +28,7 @@ void setup() {
 }
 
 void loop() {
-  if (SA01.getData() = "OK") {                  // get All data from WindQX device
+  if (SA01.getData() == "OK") {                  // get All data from WindQX device
     float temperature = SA01.getTemperature();  // return temperature in celsius
     float wind = SA01.getWind();                // return wind speed in Km/h
     Serial.printf("Temperature: %0.1lf°C  Wind speed: %0.1lfKm/h \n", temperature, wind);
